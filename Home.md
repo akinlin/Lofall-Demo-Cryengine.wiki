@@ -1,5 +1,9 @@
-#Welcome to the Lofall-Demo-Cryengine wiki!
+# Lofall Demo Wiki  
+This is the wiki for the Lofall Demo project. Since the team is so small no need for formalities, feel free to add/update/clean-up as you see fit.  
 
-Technical Details
-- Cryengine v5.3.4
+
+## Technical Details  
+- Cryengine v5.3.4  
+- C++  
+
 
