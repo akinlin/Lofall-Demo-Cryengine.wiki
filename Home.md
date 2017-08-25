@@ -5,6 +5,7 @@ This is the wiki for the Lofall Demo project. Since the team is so small no need
 ## Technical Details  
 - Cryengine v5.3.4  
 - C++  
+- Visual Studio required for project development  
 
 ## Projects  
 The Projects section is used to create new ideas and features and track their progress from the discussion phase to the completion phase. Features should be high-level concepts that generate discrete tasks that can be converted into Issues and assigned to team members for completion. Since the team is so small all team members can create new features. As the team grows this would become a tool mostly managed by the project manager and design teams.  
