@@ -6,4 +6,7 @@ This is the wiki for the Lofall Demo project. Since the team is so small no need
 - Cryengine v5.3.4  
 - C++  
 
+## Projects  
+The Projects section is used to create new ideas and features and track their progress from the discussion phase to the completion phase. 
+
 
