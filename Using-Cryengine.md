@@ -6,4 +6,5 @@ Cryengine V manages projects within the 'Cryengine Launcher'. It also includes a
 ## Code  
 Changes can't be done while editor is open.  
 Debugging and running the game can be done inside the code editor.  
+Project files need to be generated first by righ clicking the project file and selecting 'generate project'.  
 
