@@ -5,4 +5,5 @@
 - SourceTree git app - [download](https://www.sourcetreeapp.com/)
 - Notepad++ - [download](https://notepad-plus-plus.org/download/v7.5.1.html)
 - 7-Zip - [download](http://www.7-zip.org/download.html)
+- Python 3.x - [download](https://www.python.org/downloads/)
 
