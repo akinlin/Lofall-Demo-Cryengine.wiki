@@ -4,4 +4,5 @@
 - Visual Studio (free version) - [download](https://code.visualstudio.com/?wt.mc_id=vscom_downloads)  
 - SourceTree git app - [download](https://www.sourcetreeapp.com/)
 - Notepad++ - [download](https://notepad-plus-plus.org/download/v7.5.1.html)
+- 7-Zip - [download](http://www.7-zip.org/download.html)
 
